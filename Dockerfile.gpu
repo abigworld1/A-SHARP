@@ -1,0 +1,38 @@
+FROM nvidia/cuda:12.1.1-cudnn8-devel-ubuntu22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y \
+    python3.11 \
+    python3.11-dev \
+    python3-tk \
+    git \
+    wget \
+    curl \
+    ffmpeg \
+    libsm6 \
+    libxext6 \
+    tzdata \
+    screen \
+    latexmk \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN ln -sf /usr/bin/python3.11 /usr/bin/python && \
+    ln -sf /usr/bin/python3.11 /usr/bin/python3
+
+WORKDIR /sharp
+
+COPY requirements-gpu.txt requirements.txt
+
+# Install uv and use it to install Python packages
+RUN curl -LsSf https://astral.sh/uv/install.sh | sh && \
+    /root/.local/bin/uv pip install --system --no-cache -r requirements.txt
+
+ENV PATH="/root/.local/bin:${PATH}"
+
+COPY . .
+
+ENV PYTHONPATH="${PYTHONPATH}:/sharp"
+EXPOSE 8888
+
+CMD ["bash"]

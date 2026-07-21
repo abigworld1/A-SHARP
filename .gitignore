@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+build/
+demo/
+experiments/
+reproduced/
+.pytest_cache/
+.coverage
+.mplconfig/

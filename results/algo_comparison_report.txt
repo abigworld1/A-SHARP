@@ -1,0 +1,1918 @@
+====================================================================================================
+ALGORITHM COMPARISON REPORT
+====================================================================================================
+
+Total runs analyzed: 72000
+Algorithms: ['tp', 'pibt', 'pibttp-ta', 'sharp', 'adaptive-sharp']
+Maps: ['narrow-bicon', 'narrow-bicon-de', 'tree', 'well-formed']
+
+================================================================================
+IMPORTANT: Per-Configuration Analysis
+================================================================================
+Overall averages can be misleading due to Simpson's Paradox.
+Algorithms may succeed in different configurations (e.g., only low task frequency).
+Each configuration must be analyzed independently.
+
+## Experiment Completion by Configuration
+
+### Map: narrow-bicon
+
+**Agents=5, TaskProb=0.5**
+  tp: SUCCESS 16/100 (16.0%) [INCOMPLETE=84]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.0**
+  tp: SUCCESS 6/100 (6.0%) [INCOMPLETE=94]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.5**
+  tp: SUCCESS 3/100 (3.0%) [INCOMPLETE=97]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+### Map: narrow-bicon-de
+
+**Agents=5, TaskProb=0.5**
+  tp: SUCCESS 16/100 (16.0%) [INCOMPLETE=84]
+  pibt: SUCCESS 51/100 (51.0%) [INCOMPLETE=49]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.0**
+  tp: SUCCESS 5/100 (5.0%) [INCOMPLETE=95]
+  pibt: SUCCESS 23/100 (23.0%) [INCOMPLETE=77]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.5**
+  tp: SUCCESS 1/100 (1.0%) [INCOMPLETE=99]
+  pibt: SUCCESS 5/100 (5.0%) [INCOMPLETE=95]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.0**
+  tp: SUCCESS 2/100 (2.0%) [INCOMPLETE=98]
+  pibt: SUCCESS 4/100 (4.0%) [INCOMPLETE=96]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 23/100 (23.0%) [INCOMPLETE=77]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 4/100 (4.0%) [INCOMPLETE=96]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 2/100 (2.0%) [INCOMPLETE=98]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 1/100 (1.0%) [INCOMPLETE=99]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 1/100 (1.0%) [INCOMPLETE=99]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 10/100 (10.0%) [INCOMPLETE=90]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 1/100 (1.0%) [INCOMPLETE=99]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 8/100 (8.0%) [INCOMPLETE=92]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 4/100 (4.0%) [INCOMPLETE=96]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 3/100 (3.0%) [INCOMPLETE=97]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+### Map: tree
+
+**Agents=5, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 86/100 (86.0%) [INCOMPLETE=14]
+  pibttp-ta: SUCCESS 69/100 (69.0%) [INCOMPLETE=31]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 71/100 (71.0%) [INCOMPLETE=29]
+  pibttp-ta: SUCCESS 59/100 (59.0%) [INCOMPLETE=41]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 73/100 (73.0%) [INCOMPLETE=27]
+  pibttp-ta: SUCCESS 41/100 (41.0%) [INCOMPLETE=59]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 54/100 (54.0%) [INCOMPLETE=46]
+  pibttp-ta: SUCCESS 25/100 (25.0%) [INCOMPLETE=75]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 50/100 (50.0%) [INCOMPLETE=50]
+  pibttp-ta: SUCCESS 19/100 (19.0%) [INCOMPLETE=81]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 35/100 (35.0%) [INCOMPLETE=65]
+  pibttp-ta: SUCCESS 20/100 (20.0%) [INCOMPLETE=80]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 48/100 (48.0%) [INCOMPLETE=52]
+  pibttp-ta: SUCCESS 22/100 (22.0%) [INCOMPLETE=78]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 17/100 (17.0%) [INCOMPLETE=83]
+  pibttp-ta: SUCCESS 2/100 (2.0%) [INCOMPLETE=98]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 9/100 (9.0%) [INCOMPLETE=91]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 9/100 (9.0%) [INCOMPLETE=91]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 2/100 (2.0%) [INCOMPLETE=98]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 1/100 (1.0%) [INCOMPLETE=99]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 15/100 (15.0%) [INCOMPLETE=85]
+  pibttp-ta: SUCCESS 4/100 (4.0%) [INCOMPLETE=96]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 3/100 (3.0%) [INCOMPLETE=97]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 4/100 (4.0%) [INCOMPLETE=96]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 1/100 (1.0%) [INCOMPLETE=99]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=0.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 1/100 (1.0%) [INCOMPLETE=99]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.5**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=3.0**
+  tp: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibt: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  pibttp-ta: SUCCESS 0/100 (0.0%) [INCOMPLETE=100]
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+### Map: well-formed
+
+**Agents=5, TaskProb=0.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=1.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=2.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=5, TaskProb=3.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=0.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=1.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=2.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=10, TaskProb=3.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=0.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=1.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=2.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=15, TaskProb=3.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=0.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=1.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=2.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=20, TaskProb=3.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=0.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=1.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=2.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=25, TaskProb=3.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=0.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=1.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=2.5**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+**Agents=30, TaskProb=3.0**
+  tp: SUCCESS 100/100 (100.0%)
+  pibt: SUCCESS 100/100 (100.0%)
+  pibttp-ta: SUCCESS 100/100 (100.0%)
+  sharp: SUCCESS 100/100 (100.0%)
+  adaptive-sharp: SUCCESS 100/100 (100.0%)
+
+
+## Success Rate by Configuration
+
+Success rate is the percentage of runs that completed all tasks within the timeout.
+
+### narrow-bicon
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp |
+|--------|----------|----------|----------|----------|----------|----------|
+| 5 | 0.5 | 16.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 1.0 | 6.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 1.5 | 3.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 2.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 2.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 3.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 0.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 1.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 1.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 2.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 2.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 3.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 0.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 1.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 1.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 2.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 2.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 3.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 0.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 1.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 1.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 2.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 2.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 3.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 0.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 1.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 1.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 2.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 2.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 3.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 0.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 1.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 1.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 2.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 2.5 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 3.0 | N/A | 100.0% | 100.0% | 100.0% | 100.0% |
+
+### narrow-bicon-de
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp |
+|--------|----------|----------|----------|----------|----------|----------|
+| 5 | 0.5 | 16.0% | 51.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 1.0 | 5.0% | 23.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 1.5 | 1.0% | 5.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 2.0 | 2.0% | 4.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 2.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 5 | 3.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 10 | 0.5 | N/A | 23.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 1.0 | N/A | 4.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 1.5 | N/A | 2.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 2.0 | N/A | 1.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 2.5 | N/A | 1.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 3.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 15 | 0.5 | N/A | 10.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 1.0 | N/A | 1.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 1.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 15 | 2.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 15 | 2.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 15 | 3.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 20 | 0.5 | N/A | 8.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 1.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 20 | 1.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 20 | 2.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 20 | 2.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 20 | 3.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 25 | 0.5 | N/A | 4.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 1.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 25 | 1.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 25 | 2.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 25 | 2.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 25 | 3.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 30 | 0.5 | N/A | 3.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 1.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 30 | 1.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 30 | 2.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 30 | 2.5 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+| 30 | 3.0 | N/A | N/A | 100.0% | 100.0% | 100.0% |
+
+### tree
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp |
+|--------|----------|----------|----------|----------|----------|----------|
+| 5 | 0.5 | N/A | 86.0% | 69.0% | 100.0% | 100.0% |
+| 5 | 1.0 | N/A | 71.0% | 59.0% | 100.0% | 100.0% |
+| 5 | 1.5 | N/A | 73.0% | 41.0% | 100.0% | 100.0% |
+| 5 | 2.0 | N/A | 54.0% | 25.0% | 100.0% | 100.0% |
+| 5 | 2.5 | N/A | 50.0% | 19.0% | 100.0% | 100.0% |
+| 5 | 3.0 | N/A | 35.0% | 20.0% | 100.0% | 100.0% |
+| 10 | 0.5 | N/A | 48.0% | 22.0% | 100.0% | 100.0% |
+| 10 | 1.0 | N/A | 17.0% | 2.0% | 100.0% | 100.0% |
+| 10 | 1.5 | N/A | 9.0% | N/A | 100.0% | 100.0% |
+| 10 | 2.0 | N/A | 9.0% | N/A | 100.0% | 100.0% |
+| 10 | 2.5 | N/A | 2.0% | N/A | 100.0% | 100.0% |
+| 10 | 3.0 | N/A | 1.0% | N/A | 100.0% | 100.0% |
+| 15 | 0.5 | N/A | 15.0% | 4.0% | 100.0% | 100.0% |
+| 15 | 1.0 | N/A | 3.0% | N/A | 100.0% | 100.0% |
+| 15 | 1.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 15 | 2.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 15 | 2.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 15 | 3.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 20 | 0.5 | N/A | 4.0% | N/A | 100.0% | 100.0% |
+| 20 | 1.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 20 | 1.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 20 | 2.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 20 | 2.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 20 | 3.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 25 | 0.5 | N/A | 1.0% | N/A | 100.0% | 100.0% |
+| 25 | 1.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 25 | 1.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 25 | 2.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 25 | 2.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 25 | 3.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 30 | 0.5 | N/A | 1.0% | N/A | 100.0% | 100.0% |
+| 30 | 1.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 30 | 1.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 30 | 2.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 30 | 2.5 | N/A | N/A | N/A | 100.0% | 100.0% |
+| 30 | 3.0 | N/A | N/A | N/A | 100.0% | 100.0% |
+
+### well-formed
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp |
+|--------|----------|----------|----------|----------|----------|----------|
+| 5 | 0.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 1.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 1.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 2.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 2.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 5 | 3.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 0.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 1.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 1.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 2.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 2.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 10 | 3.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 0.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 1.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 1.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 2.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 2.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 15 | 3.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 0.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 1.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 1.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 2.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 2.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 20 | 3.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 0.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 1.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 1.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 2.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 2.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 25 | 3.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 0.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 1.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 1.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 2.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 2.5 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| 30 | 3.0 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+
+
+## Average Computation Time (Including Timeouts)
+
+Average computation time includes all runs (successful and failed/timeout).
+This reflects the real-world cost of using each algorithm.
+
+### narrow-bicon
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 0.32s | 0.19s | 0.23s | 0.65s | 0.58s | **pibt** |
+| 5 | 1.0 | 0.61s | 0.49s | 0.54s | 1.21s | 1.15s | **pibt** |
+| 5 | 1.5 | 0.98s | 0.96s | 1.04s | 1.88s | 1.84s | **pibt** |
+| 5 | 2.0 | NaNs | 1.63s | 1.77s | 2.70s | 2.67s | **pibt** |
+| 5 | 2.5 | NaNs | 2.57s | 2.89s | 3.70s | 3.65s | **pibt** |
+| 5 | 3.0 | NaNs | 3.93s | 4.39s | 4.72s | 4.72s | **pibt** |
+| 10 | 0.5 | NaNs | 0.18s | 0.21s | 1.32s | 1.10s | **pibt** |
+| 10 | 1.0 | NaNs | 0.40s | 0.47s | 2.21s | 1.96s | **pibt** |
+| 10 | 1.5 | NaNs | 0.73s | 0.83s | 3.24s | 2.87s | **pibt** |
+| 10 | 2.0 | NaNs | 1.21s | 1.36s | 4.35s | 3.99s | **pibt** |
+| 10 | 2.5 | NaNs | 1.90s | 2.12s | 5.66s | 5.25s | **pibt** |
+| 10 | 3.0 | NaNs | 2.70s | 3.22s | 6.89s | 6.34s | **pibt** |
+| 15 | 0.5 | NaNs | 0.21s | 0.24s | 2.42s | 1.88s | **pibt** |
+| 15 | 1.0 | NaNs | 0.39s | 0.47s | 3.63s | 3.07s | **pibt** |
+| 15 | 1.5 | NaNs | 0.72s | 0.82s | 5.31s | 4.50s | **pibt** |
+| 15 | 2.0 | NaNs | 1.13s | 1.29s | 6.93s | 6.08s | **pibt** |
+| 15 | 2.5 | NaNs | 1.76s | 2.02s | 8.82s | 7.68s | **pibt** |
+| 15 | 3.0 | NaNs | 2.52s | 2.83s | 10.52s | 9.35s | **pibt** |
+| 20 | 0.5 | NaNs | 0.24s | 0.27s | 3.95s | 2.89s | **pibt** |
+| 20 | 1.0 | NaNs | 0.41s | 0.49s | 5.79s | 4.61s | **pibt** |
+| 20 | 1.5 | NaNs | 0.73s | 0.82s | 7.78s | 6.56s | **pibt** |
+| 20 | 2.0 | NaNs | 1.14s | 1.28s | 10.28s | 8.71s | **pibt** |
+| 20 | 2.5 | NaNs | 1.72s | 1.92s | 13.07s | 11.10s | **pibt** |
+| 20 | 3.0 | NaNs | 2.45s | 2.66s | 15.71s | 13.32s | **pibt** |
+| 25 | 0.5 | NaNs | 0.28s | 0.32s | 5.22s | 3.71s | **pibt** |
+| 25 | 1.0 | NaNs | 0.44s | 0.53s | 8.69s | 6.69s | **pibt** |
+| 25 | 1.5 | NaNs | 0.77s | 0.85s | 11.78s | 9.34s | **pibt** |
+| 25 | 2.0 | NaNs | 1.19s | 1.32s | 14.96s | 12.51s | **pibt** |
+| 25 | 2.5 | NaNs | 1.83s | 1.98s | 18.87s | 15.79s | **pibt** |
+| 25 | 3.0 | NaNs | 2.50s | 2.72s | 22.42s | 18.56s | **pibt** |
+| 30 | 0.5 | NaNs | 0.32s | 0.38s | 6.39s | 4.35s | **pibt** |
+| 30 | 1.0 | NaNs | 0.48s | 0.58s | 12.16s | 9.35s | **pibt** |
+| 30 | 1.5 | NaNs | 0.80s | 0.91s | 16.14s | 13.01s | **pibt** |
+| 30 | 2.0 | NaNs | 1.23s | 1.34s | 21.18s | 17.20s | **pibt** |
+| 30 | 2.5 | NaNs | 1.88s | 2.00s | 25.80s | 21.40s | **pibt** |
+| 30 | 3.0 | NaNs | 2.49s | 2.61s | 31.26s | 25.30s | **pibt** |
+
+### narrow-bicon-de
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 0.34s | 0.21s | 0.26s | 0.69s | 0.62s | **pibt** |
+| 5 | 1.0 | 0.67s | 0.53s | 0.60s | 1.30s | 1.25s | **pibt** |
+| 5 | 1.5 | 1.32s | 1.00s | 1.13s | 2.05s | 1.99s | **pibt** |
+| 5 | 2.0 | 1.85s | 1.74s | 1.98s | 2.92s | 2.85s | **pibt** |
+| 5 | 2.5 | NaNs | NaNs | 3.17s | 3.89s | 3.86s | **pibttp-ta** |
+| 5 | 3.0 | NaNs | NaNs | 5.12s | 5.10s | 5.04s | **adaptive-sharp** |
+| 10 | 0.5 | NaNs | 0.20s | 0.23s | 1.39s | 1.15s | **pibt** |
+| 10 | 1.0 | NaNs | 0.43s | 0.52s | 2.37s | 2.08s | **pibt** |
+| 10 | 1.5 | NaNs | 0.84s | 0.90s | 3.41s | 3.06s | **pibt** |
+| 10 | 2.0 | NaNs | 1.24s | 1.45s | 4.62s | 4.27s | **pibt** |
+| 10 | 2.5 | NaNs | 1.77s | 2.35s | 5.96s | 5.47s | **pibt** |
+| 10 | 3.0 | NaNs | NaNs | 3.65s | 7.40s | 6.85s | **pibttp-ta** |
+| 15 | 0.5 | NaNs | 0.22s | 0.25s | 2.53s | 1.98s | **pibt** |
+| 15 | 1.0 | NaNs | 0.46s | 0.51s | 3.91s | 3.30s | **pibt** |
+| 15 | 1.5 | NaNs | NaNs | 0.86s | 5.49s | 4.68s | **pibttp-ta** |
+| 15 | 2.0 | NaNs | NaNs | 1.36s | 7.22s | 6.22s | **pibttp-ta** |
+| 15 | 2.5 | NaNs | NaNs | 2.10s | 9.21s | 8.05s | **pibttp-ta** |
+| 15 | 3.0 | NaNs | NaNs | 3.10s | 11.12s | 9.78s | **pibttp-ta** |
+| 20 | 0.5 | NaNs | 0.24s | 0.29s | 4.11s | 3.09s | **pibt** |
+| 20 | 1.0 | NaNs | NaNs | 0.52s | 6.13s | 4.91s | **pibttp-ta** |
+| 20 | 1.5 | NaNs | NaNs | 0.88s | 8.35s | 6.99s | **pibttp-ta** |
+| 20 | 2.0 | NaNs | NaNs | 1.35s | 10.95s | 9.16s | **pibttp-ta** |
+| 20 | 2.5 | NaNs | NaNs | 2.02s | 13.85s | 11.76s | **pibttp-ta** |
+| 20 | 3.0 | NaNs | NaNs | 2.86s | 16.52s | 14.01s | **pibttp-ta** |
+| 25 | 0.5 | NaNs | 0.29s | 0.34s | 5.57s | 4.02s | **pibt** |
+| 25 | 1.0 | NaNs | NaNs | 0.57s | 8.96s | 7.03s | **pibttp-ta** |
+| 25 | 1.5 | NaNs | NaNs | 0.92s | 12.20s | 9.85s | **pibttp-ta** |
+| 25 | 2.0 | NaNs | NaNs | 1.40s | 15.83s | 13.00s | **pibttp-ta** |
+| 25 | 2.5 | NaNs | NaNs | 2.07s | 19.59s | 16.25s | **pibttp-ta** |
+| 25 | 3.0 | NaNs | NaNs | 2.94s | 23.72s | 19.71s | **pibttp-ta** |
+| 30 | 0.5 | NaNs | 0.32s | 0.40s | 6.96s | 4.68s | **pibt** |
+| 30 | 1.0 | NaNs | NaNs | 0.61s | 12.63s | 9.51s | **pibttp-ta** |
+| 30 | 1.5 | NaNs | NaNs | 0.95s | 17.07s | 13.55s | **pibttp-ta** |
+| 30 | 2.0 | NaNs | NaNs | 1.47s | 21.67s | 17.59s | **pibttp-ta** |
+| 30 | 2.5 | NaNs | NaNs | 2.12s | 27.19s | 21.99s | **pibttp-ta** |
+| 30 | 3.0 | NaNs | NaNs | 3.02s | 32.63s | 26.63s | **pibttp-ta** |
+
+### tree
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | NaNs | 0.40s | 0.46s | 5.22s | 2.00s | **pibt** |
+| 5 | 1.0 | NaNs | 1.19s | 1.28s | 9.13s | 3.57s | **pibt** |
+| 5 | 1.5 | NaNs | 2.62s | 2.82s | 13.49s | 5.81s | **pibt** |
+| 5 | 2.0 | NaNs | 4.70s | 5.25s | 17.87s | 8.06s | **pibt** |
+| 5 | 2.5 | NaNs | 7.99s | 8.93s | 22.25s | 10.36s | **pibt** |
+| 5 | 3.0 | NaNs | 13.34s | 14.96s | 27.98s | 12.98s | **adaptive-sharp** |
+| 10 | 0.5 | NaNs | 0.35s | 0.45s | 14.52s | 4.95s | **pibt** |
+| 10 | 1.0 | NaNs | 0.90s | 1.05s | 24.97s | 8.20s | **pibt** |
+| 10 | 1.5 | NaNs | 1.97s | NaNs | 36.71s | 13.26s | **pibt** |
+| 10 | 2.0 | NaNs | 3.39s | NaNs | 48.33s | 17.17s | **pibt** |
+| 10 | 2.5 | NaNs | 5.26s | NaNs | 59.69s | 21.48s | **pibt** |
+| 10 | 3.0 | NaNs | 7.40s | NaNs | 70.54s | 25.12s | **pibt** |
+| 15 | 0.5 | NaNs | 0.38s | 0.41s | 26.95s | 8.99s | **pibt** |
+| 15 | 1.0 | NaNs | 0.90s | NaNs | 46.26s | 15.41s | **pibt** |
+| 15 | 1.5 | NaNs | NaNs | NaNs | 66.60s | 23.95s | **adaptive-sharp** |
+| 15 | 2.0 | NaNs | NaNs | NaNs | 87.70s | 31.06s | **adaptive-sharp** |
+| 15 | 2.5 | NaNs | NaNs | NaNs | 107.36s | 38.92s | **adaptive-sharp** |
+| 15 | 3.0 | NaNs | NaNs | NaNs | 127.49s | 44.79s | **adaptive-sharp** |
+| 20 | 0.5 | NaNs | 0.41s | NaNs | 40.63s | 15.79s | **pibt** |
+| 20 | 1.0 | NaNs | NaNs | NaNs | 71.02s | 27.75s | **adaptive-sharp** |
+| 20 | 1.5 | NaNs | NaNs | NaNs | 103.79s | 41.86s | **adaptive-sharp** |
+| 20 | 2.0 | NaNs | NaNs | NaNs | 133.75s | 54.52s | **adaptive-sharp** |
+| 20 | 2.5 | NaNs | NaNs | NaNs | 165.40s | 68.31s | **adaptive-sharp** |
+| 20 | 3.0 | NaNs | NaNs | NaNs | 195.85s | 78.73s | **adaptive-sharp** |
+| 25 | 0.5 | NaNs | 0.52s | NaNs | 55.86s | 29.98s | **pibt** |
+| 25 | 1.0 | NaNs | NaNs | NaNs | 97.77s | 52.00s | **adaptive-sharp** |
+| 25 | 1.5 | NaNs | NaNs | NaNs | 141.21s | 79.27s | **adaptive-sharp** |
+| 25 | 2.0 | NaNs | NaNs | NaNs | 184.93s | 102.54s | **adaptive-sharp** |
+| 25 | 2.5 | NaNs | NaNs | NaNs | 229.02s | 129.27s | **adaptive-sharp** |
+| 25 | 3.0 | NaNs | NaNs | NaNs | 269.02s | 152.77s | **adaptive-sharp** |
+| 30 | 0.5 | NaNs | 0.52s | NaNs | 73.60s | 75.84s | **pibt** |
+| 30 | 1.0 | NaNs | NaNs | NaNs | 126.07s | 129.72s | **sharp** |
+| 30 | 1.5 | NaNs | NaNs | NaNs | 181.49s | 186.89s | **sharp** |
+| 30 | 2.0 | NaNs | NaNs | NaNs | 235.26s | 241.84s | **sharp** |
+| 30 | 2.5 | NaNs | NaNs | NaNs | 288.46s | 296.84s | **sharp** |
+| 30 | 3.0 | NaNs | NaNs | NaNs | 345.83s | 355.66s | **sharp** |
+
+### well-formed
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 0.29s | 0.30s | 0.32s | 0.56s | 0.54s | **tp** |
+| 5 | 1.0 | 0.58s | 0.55s | 0.58s | 1.05s | 1.01s | **pibt** |
+| 5 | 1.5 | 0.94s | 0.97s | 0.95s | 1.61s | 1.56s | **tp** |
+| 5 | 2.0 | 1.39s | 1.47s | 1.56s | 2.32s | 2.24s | **tp** |
+| 5 | 2.5 | 1.95s | 2.21s | 2.30s | 3.28s | 3.18s | **tp** |
+| 5 | 3.0 | 2.66s | 3.17s | 3.37s | 4.52s | 4.46s | **tp** |
+| 10 | 0.5 | 0.39s | 0.28s | 0.28s | 0.84s | 0.73s | **pibt** |
+| 10 | 1.0 | 0.67s | 0.42s | 0.46s | 1.42s | 1.24s | **pibt** |
+| 10 | 1.5 | 1.02s | 0.68s | 0.73s | 2.13s | 1.91s | **pibt** |
+| 10 | 2.0 | 1.38s | 0.94s | 1.02s | 2.93s | 2.61s | **pibt** |
+| 10 | 2.5 | 1.88s | 1.34s | 1.47s | 4.20s | 3.68s | **pibt** |
+| 10 | 3.0 | 2.68s | 1.98s | 2.18s | 5.64s | 5.06s | **pibt** |
+| 15 | 0.5 | 0.60s | 0.29s | 0.31s | 1.32s | 1.07s | **pibt** |
+| 15 | 1.0 | 0.76s | 0.39s | 0.42s | 1.96s | 1.57s | **pibt** |
+| 15 | 1.5 | 1.14s | 0.59s | 0.65s | 3.05s | 2.51s | **pibt** |
+| 15 | 2.0 | 1.63s | 0.85s | 0.96s | 4.35s | 3.53s | **pibt** |
+| 15 | 2.5 | 2.36s | 1.24s | 1.40s | 6.22s | 5.16s | **pibt** |
+| 15 | 3.0 | 3.06s | 1.70s | 1.91s | 7.81s | 6.58s | **pibt** |
+| 20 | 0.5 | 0.82s | 0.32s | 0.35s | 1.72s | 1.37s | **pibt** |
+| 20 | 1.0 | 0.97s | 0.40s | 0.45s | 2.94s | 2.24s | **pibt** |
+| 20 | 1.5 | 1.43s | 0.57s | 0.66s | 4.27s | 3.35s | **pibt** |
+| 20 | 2.0 | 2.14s | 0.82s | 0.98s | 6.48s | 5.09s | **pibt** |
+| 20 | 2.5 | 2.90s | 1.21s | 1.40s | 8.78s | 6.81s | **pibt** |
+| 20 | 3.0 | 3.63s | 1.59s | 1.85s | 10.67s | 8.61s | **pibt** |
+| 25 | 0.5 | 0.87s | 0.36s | 0.38s | 1.89s | 1.56s | **pibt** |
+| 25 | 1.0 | 1.38s | 0.43s | 0.48s | 4.25s | 3.09s | **pibt** |
+| 25 | 1.5 | 1.88s | 0.60s | 0.72s | 6.53s | 4.92s | **pibt** |
+| 25 | 2.0 | 2.63s | 0.85s | 1.04s | 9.23s | 6.80s | **pibt** |
+| 25 | 2.5 | 3.33s | 1.18s | 1.45s | 11.69s | 8.83s | **pibt** |
+| 25 | 3.0 | 4.25s | 1.55s | 1.89s | 13.90s | 10.79s | **pibt** |
+| 30 | 0.5 | 0.91s | 0.40s | 0.42s | 2.17s | 1.75s | **pibt** |
+| 30 | 1.0 | 2.20s | 0.48s | 0.55s | 6.79s | 4.94s | **pibt** |
+| 30 | 1.5 | 2.39s | 0.64s | 0.78s | 9.33s | 6.53s | **pibt** |
+| 30 | 2.0 | 3.16s | 0.87s | 1.10s | 12.27s | 8.79s | **pibt** |
+| 30 | 2.5 | 3.91s | 1.20s | 1.49s | 15.32s | 11.10s | **pibt** |
+| 30 | 3.0 | 4.82s | 1.57s | 1.96s | 18.24s | 13.34s | **pibt** |
+
+
+## Per-Configuration Metric Comparison (SUCCESS runs only)
+
+### Makespan
+
+**narrow-bicon**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 717.688 | 675.460 | 685.480 | 668.810 | 659.090 | **adaptive-sharp** |
+| 5 | 1.0 | 1246.500 | 1219.750 | 1230.320 | 1184.300 | 1177.440 | **adaptive-sharp** |
+| 5 | 1.5 | 1789.000 | 1771.450 | 1795.880 | 1714.690 | 1709.520 | **adaptive-sharp** |
+| 5 | 2.0 | NaN | 2306.820 | 2330.780 | 2228.420 | 2224.280 | **adaptive-sharp** |
+| 5 | 2.5 | NaN | 2856.370 | 2901.050 | 2761.400 | 2755.720 | **adaptive-sharp** |
+| 5 | 3.0 | NaN | 3383.830 | 3417.590 | 3251.230 | 3254.310 | **sharp** |
+| 10 | 0.5 | NaN | 431.180 | 438.450 | 427.600 | 417.960 | **adaptive-sharp** |
+| 10 | 1.0 | NaN | 729.750 | 746.320 | 699.970 | 692.460 | **adaptive-sharp** |
+| 10 | 1.5 | NaN | 1055.810 | 1070.650 | 992.800 | 985.890 | **adaptive-sharp** |
+| 10 | 2.0 | NaN | 1363.990 | 1379.900 | 1278.690 | 1276.540 | **adaptive-sharp** |
+| 10 | 2.5 | NaN | 1701.970 | 1716.580 | 1576.250 | 1577.970 | **sharp** |
+| 10 | 3.0 | NaN | 1995.620 | 2026.370 | 1855.910 | 1857.940 | **sharp** |
+| 15 | 0.5 | NaN | 367.920 | 376.120 | 368.790 | 359.140 | **adaptive-sharp** |
+| 15 | 1.0 | NaN | 577.100 | 584.500 | 545.960 | 536.680 | **adaptive-sharp** |
+| 15 | 1.5 | NaN | 817.920 | 826.330 | 758.720 | 750.440 | **adaptive-sharp** |
+| 15 | 2.0 | NaN | 1057.660 | 1059.550 | 967.290 | 962.870 | **adaptive-sharp** |
+| 15 | 2.5 | NaN | 1313.480 | 1318.130 | 1187.440 | 1179.570 | **adaptive-sharp** |
+| 15 | 3.0 | NaN | 1544.280 | 1539.120 | 1392.690 | 1396.510 | **sharp** |
+| 20 | 0.5 | NaN | 348.460 | 352.760 | 353.680 | 348.150 | **adaptive-sharp** |
+| 20 | 1.0 | NaN | 500.180 | 503.710 | 478.640 | 461.450 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | 708.280 | 699.840 | 641.760 | 634.490 | **adaptive-sharp** |
+| 20 | 2.0 | NaN | 905.750 | 893.640 | 813.820 | 811.590 | **adaptive-sharp** |
+| 20 | 2.5 | NaN | 1123.670 | 1104.830 | 997.740 | 994.760 | **adaptive-sharp** |
+| 20 | 3.0 | NaN | 1317.060 | 1290.170 | 1168.290 | 1166.660 | **adaptive-sharp** |
+| 25 | 0.5 | NaN | 344.630 | 347.080 | 350.270 | 346.070 | **pibt** |
+| 25 | 1.0 | NaN | 456.450 | 457.420 | 440.570 | 422.530 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | 639.860 | 624.250 | 584.470 | 568.870 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | 818.340 | 790.690 | 729.240 | 723.990 | **adaptive-sharp** |
+| 25 | 2.5 | NaN | 1017.660 | 979.910 | 890.420 | 882.070 | **adaptive-sharp** |
+| 25 | 3.0 | NaN | 1178.600 | 1143.260 | 1039.170 | 1032.290 | **adaptive-sharp** |
+| 30 | 0.5 | NaN | 345.480 | 344.800 | 349.760 | 343.730 | **adaptive-sharp** |
+| 30 | 1.0 | NaN | 432.120 | 427.000 | 417.160 | 397.470 | **adaptive-sharp** |
+| 30 | 1.5 | NaN | 593.710 | 571.990 | 540.020 | 528.520 | **adaptive-sharp** |
+| 30 | 2.0 | NaN | 756.330 | 719.340 | 679.050 | 667.790 | **adaptive-sharp** |
+| 30 | 2.5 | NaN | 933.580 | 888.460 | 818.470 | 808.110 | **adaptive-sharp** |
+| 30 | 3.0 | NaN | 1094.810 | 1038.640 | 962.300 | 949.140 | **adaptive-sharp** |
+
+**narrow-bicon-de**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 733.750 | 695.471 | 717.320 | 697.090 | 686.210 | **adaptive-sharp** |
+| 5 | 1.0 | 1328.000 | 1270.826 | 1304.190 | 1253.320 | 1238.320 | **adaptive-sharp** |
+| 5 | 1.5 | 2013.000 | 1768.200 | 1870.250 | 1792.530 | 1774.280 | **pibt** |
+| 5 | 2.0 | 2479.500 | 2340.250 | 2453.290 | 2335.550 | 2323.960 | **adaptive-sharp** |
+| 5 | 2.5 | NaN | NaN | 3036.250 | 2888.030 | 2871.150 | **adaptive-sharp** |
+| 5 | 3.0 | NaN | NaN | 3610.580 | 3433.750 | 3413.060 | **adaptive-sharp** |
+| 10 | 0.5 | NaN | 439.522 | 459.410 | 440.540 | 427.680 | **adaptive-sharp** |
+| 10 | 1.0 | NaN | 753.500 | 783.140 | 730.200 | 716.730 | **adaptive-sharp** |
+| 10 | 1.5 | NaN | 1117.000 | 1109.020 | 1023.150 | 1012.110 | **adaptive-sharp** |
+| 10 | 2.0 | NaN | 1383.000 | 1438.530 | 1325.290 | 1316.930 | **adaptive-sharp** |
+| 10 | 2.5 | NaN | 1599.000 | 1774.340 | 1629.790 | 1618.470 | **pibt** |
+| 10 | 3.0 | NaN | NaN | 2106.300 | 1931.500 | 1928.130 | **adaptive-sharp** |
+| 15 | 0.5 | NaN | 377.200 | 381.780 | 372.910 | 363.880 | **adaptive-sharp** |
+| 15 | 1.0 | NaN | 636.000 | 605.440 | 562.310 | 550.920 | **adaptive-sharp** |
+| 15 | 1.5 | NaN | NaN | 847.980 | 775.620 | 762.940 | **adaptive-sharp** |
+| 15 | 2.0 | NaN | NaN | 1095.630 | 992.520 | 984.830 | **adaptive-sharp** |
+| 15 | 2.5 | NaN | NaN | 1349.500 | 1215.680 | 1209.500 | **adaptive-sharp** |
+| 15 | 3.0 | NaN | NaN | 1600.740 | 1437.320 | 1430.620 | **adaptive-sharp** |
+| 20 | 0.5 | NaN | 352.625 | 356.270 | 356.510 | 349.070 | **adaptive-sharp** |
+| 20 | 1.0 | NaN | NaN | 517.910 | 487.960 | 472.490 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | NaN | 715.310 | 655.520 | 645.030 | **adaptive-sharp** |
+| 20 | 2.0 | NaN | NaN | 917.890 | 836.100 | 826.940 | **adaptive-sharp** |
+| 20 | 2.5 | NaN | NaN | 1132.140 | 1018.810 | 1010.310 | **adaptive-sharp** |
+| 20 | 3.0 | NaN | NaN | 1337.110 | 1201.230 | 1192.230 | **adaptive-sharp** |
+| 25 | 0.5 | NaN | 353.000 | 348.690 | 350.560 | 344.360 | **adaptive-sharp** |
+| 25 | 1.0 | NaN | NaN | 472.480 | 447.730 | 430.450 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | NaN | 634.320 | 590.340 | 575.130 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | NaN | 813.080 | 747.410 | 733.340 | **adaptive-sharp** |
+| 25 | 2.5 | NaN | NaN | 995.150 | 903.150 | 890.060 | **adaptive-sharp** |
+| 25 | 3.0 | NaN | NaN | 1172.120 | 1063.570 | 1053.820 | **adaptive-sharp** |
+| 30 | 0.5 | NaN | 334.667 | 345.680 | 350.420 | 344.270 | **pibt** |
+| 30 | 1.0 | NaN | NaN | 437.440 | 420.880 | 402.430 | **adaptive-sharp** |
+| 30 | 1.5 | NaN | NaN | 576.600 | 550.180 | 534.020 | **adaptive-sharp** |
+| 30 | 2.0 | NaN | NaN | 738.520 | 688.120 | 672.340 | **adaptive-sharp** |
+| 30 | 2.5 | NaN | NaN | 901.950 | 833.120 | 813.610 | **adaptive-sharp** |
+| 30 | 3.0 | NaN | NaN | 1059.830 | 978.690 | 962.710 | **adaptive-sharp** |
+
+**tree**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | NaN | 1221.512 | 1238.029 | 1412.170 | 1251.980 | **pibt** |
+| 5 | 1.0 | NaN | 2199.789 | 2232.932 | 2525.620 | 2248.710 | **pibt** |
+| 5 | 1.5 | NaN | 3223.959 | 3289.951 | 3664.900 | 3304.440 | **pibt** |
+| 5 | 2.0 | NaN | 4208.352 | 4268.960 | 4749.970 | 4299.110 | **pibt** |
+| 5 | 2.5 | NaN | 5191.240 | 5197.684 | 5803.720 | 5267.910 | **pibt** |
+| 5 | 3.0 | NaN | 6164.114 | 6221.550 | 6911.190 | 6239.310 | **pibt** |
+| 10 | 0.5 | NaN | 763.479 | 806.864 | 957.490 | 788.360 | **pibt** |
+| 10 | 1.0 | NaN | 1300.647 | 1341.500 | 1646.540 | 1351.960 | **pibt** |
+| 10 | 1.5 | NaN | 1946.000 | NaN | 2366.100 | 1972.560 | **pibt** |
+| 10 | 2.0 | NaN | 2567.444 | NaN | 3065.450 | 2560.000 | **adaptive-sharp** |
+| 10 | 2.5 | NaN | 3137.000 | NaN | 3750.130 | 3132.170 | **adaptive-sharp** |
+| 10 | 3.0 | NaN | 3620.000 | NaN | 4412.440 | 3685.560 | **pibt** |
+| 15 | 0.5 | NaN | 626.333 | 627.000 | 804.940 | 634.390 | **pibt** |
+| 15 | 1.0 | NaN | 1010.333 | NaN | 1350.790 | 1062.710 | **pibt** |
+| 15 | 1.5 | NaN | NaN | NaN | 1912.540 | 1535.490 | **adaptive-sharp** |
+| 15 | 2.0 | NaN | NaN | NaN | 2463.840 | 1971.490 | **adaptive-sharp** |
+| 15 | 2.5 | NaN | NaN | NaN | 3000.350 | 2415.970 | **adaptive-sharp** |
+| 15 | 3.0 | NaN | NaN | NaN | 3519.240 | 2825.420 | **adaptive-sharp** |
+| 20 | 0.5 | NaN | 534.500 | NaN | 729.800 | 571.760 | **pibt** |
+| 20 | 1.0 | NaN | NaN | NaN | 1195.490 | 932.310 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | NaN | NaN | 1688.380 | 1337.840 | **adaptive-sharp** |
+| 20 | 2.0 | NaN | NaN | NaN | 2156.420 | 1708.100 | **adaptive-sharp** |
+| 20 | 2.5 | NaN | NaN | NaN | 2613.160 | 2093.340 | **adaptive-sharp** |
+| 20 | 3.0 | NaN | NaN | NaN | 3066.950 | 2441.910 | **adaptive-sharp** |
+| 25 | 0.5 | NaN | 556.000 | NaN | 675.590 | 567.710 | **pibt** |
+| 25 | 1.0 | NaN | NaN | NaN | 1087.670 | 904.740 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | NaN | NaN | 1525.540 | 1285.640 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | NaN | NaN | 1945.740 | 1628.020 | **adaptive-sharp** |
+| 25 | 2.5 | NaN | NaN | NaN | 2363.220 | 1988.580 | **adaptive-sharp** |
+| 25 | 3.0 | NaN | NaN | NaN | 2744.990 | 2335.250 | **adaptive-sharp** |
+| 30 | 0.5 | NaN | 481.000 | NaN | 650.490 | 650.490 | **pibt** |
+| 30 | 1.0 | NaN | NaN | NaN | 1014.750 | 1014.750 | **sharp** |
+| 30 | 1.5 | NaN | NaN | NaN | 1406.270 | 1406.270 | **sharp** |
+| 30 | 2.0 | NaN | NaN | NaN | 1779.650 | 1779.650 | **sharp** |
+| 30 | 2.5 | NaN | NaN | NaN | 2141.200 | 2141.200 | **sharp** |
+| 30 | 3.0 | NaN | NaN | NaN | 2515.240 | 2515.240 | **sharp** |
+
+**well-formed**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 669.330 | 653.450 | 657.780 | 656.450 | 651.580 | **adaptive-sharp** |
+| 5 | 1.0 | 1206.860 | 1172.410 | 1179.510 | 1174.760 | 1164.830 | **adaptive-sharp** |
+| 5 | 1.5 | 1752.120 | 1696.190 | 1707.590 | 1694.120 | 1681.210 | **adaptive-sharp** |
+| 5 | 2.0 | 2283.680 | 2213.560 | 2225.930 | 2205.800 | 2189.140 | **adaptive-sharp** |
+| 5 | 2.5 | 2835.430 | 2744.320 | 2758.630 | 2729.360 | 2710.980 | **adaptive-sharp** |
+| 5 | 3.0 | 3360.620 | 3255.010 | 3272.530 | 3232.340 | 3211.320 | **adaptive-sharp** |
+| 10 | 0.5 | 409.250 | 396.060 | 401.390 | 398.770 | 394.430 | **adaptive-sharp** |
+| 10 | 1.0 | 672.670 | 651.160 | 658.710 | 646.520 | 636.600 | **adaptive-sharp** |
+| 10 | 1.5 | 955.120 | 923.220 | 935.970 | 913.100 | 902.180 | **adaptive-sharp** |
+| 10 | 2.0 | 1230.730 | 1191.710 | 1208.920 | 1175.690 | 1163.860 | **adaptive-sharp** |
+| 10 | 2.5 | 1519.750 | 1472.810 | 1498.210 | 1451.850 | 1434.190 | **adaptive-sharp** |
+| 10 | 3.0 | 1791.120 | 1742.250 | 1766.020 | 1714.780 | 1691.810 | **adaptive-sharp** |
+| 15 | 0.5 | 359.830 | 343.230 | 345.830 | 346.510 | 344.920 | **pibt** |
+| 15 | 1.0 | 501.330 | 481.040 | 492.930 | 476.680 | 467.720 | **adaptive-sharp** |
+| 15 | 1.5 | 692.050 | 668.300 | 686.770 | 655.000 | 645.000 | **adaptive-sharp** |
+| 15 | 2.0 | 883.530 | 856.280 | 879.800 | 836.020 | 822.750 | **adaptive-sharp** |
+| 15 | 2.5 | 1083.820 | 1056.190 | 1085.400 | 1022.310 | 1008.270 | **adaptive-sharp** |
+| 15 | 3.0 | 1270.760 | 1243.500 | 1278.560 | 1204.250 | 1186.990 | **adaptive-sharp** |
+| 20 | 0.5 | 356.020 | 332.480 | 335.200 | 338.310 | 336.500 | **pibt** |
+| 20 | 1.0 | 428.380 | 404.670 | 416.900 | 402.180 | 393.190 | **adaptive-sharp** |
+| 20 | 1.5 | 567.990 | 545.050 | 565.650 | 529.230 | 518.470 | **adaptive-sharp** |
+| 20 | 2.0 | 714.100 | 692.930 | 720.360 | 666.240 | 651.800 | **adaptive-sharp** |
+| 20 | 2.5 | 865.330 | 851.420 | 886.320 | 809.420 | 794.480 | **adaptive-sharp** |
+| 20 | 3.0 | 1009.810 | 1000.140 | 1042.230 | 949.540 | 933.650 | **adaptive-sharp** |
+| 25 | 0.5 | 356.170 | 329.900 | 331.240 | 335.840 | 332.670 | **pibt** |
+| 25 | 1.0 | 392.330 | 366.140 | 377.310 | 366.370 | 357.930 | **adaptive-sharp** |
+| 25 | 1.5 | 495.630 | 474.210 | 499.170 | 458.180 | 445.450 | **adaptive-sharp** |
+| 25 | 2.0 | 617.130 | 597.950 | 629.910 | 565.760 | 553.160 | **adaptive-sharp** |
+| 25 | 2.5 | 736.930 | 733.160 | 774.020 | 681.760 | 668.910 | **adaptive-sharp** |
+| 25 | 3.0 | 859.340 | 858.810 | 911.670 | 795.140 | 781.390 | **adaptive-sharp** |
+| 30 | 0.5 | 355.670 | 328.580 | 330.640 | 333.270 | 331.320 | **pibt** |
+| 30 | 1.0 | 385.440 | 349.290 | 357.180 | 352.540 | 349.030 | **adaptive-sharp** |
+| 30 | 1.5 | 454.340 | 431.570 | 457.420 | 411.990 | 400.590 | **adaptive-sharp** |
+| 30 | 2.0 | 555.520 | 538.000 | 577.190 | 500.150 | 488.860 | **adaptive-sharp** |
+| 30 | 2.5 | 652.790 | 659.380 | 707.050 | 596.720 | 586.450 | **adaptive-sharp** |
+| 30 | 3.0 | 761.570 | 769.050 | 828.530 | 695.150 | 682.550 | **adaptive-sharp** |
+
+### Service Time
+
+**narrow-bicon**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 191.034 | 175.035 | 178.063 | 169.702 | 169.555 | **adaptive-sharp** |
+| 5 | 1.0 | 432.276 | 417.240 | 423.965 | 398.532 | 400.679 | **sharp** |
+| 5 | 1.5 | 696.338 | 678.751 | 687.725 | 641.433 | 648.188 | **sharp** |
+| 5 | 2.0 | NaN | 931.671 | 940.979 | 878.163 | 887.453 | **sharp** |
+| 5 | 2.5 | NaN | 1190.374 | 1208.738 | 1124.681 | 1134.599 | **sharp** |
+| 5 | 3.0 | NaN | 1449.345 | 1461.429 | 1361.285 | 1377.288 | **sharp** |
+| 10 | 0.5 | NaN | 68.067 | 69.983 | 66.087 | 63.562 | **adaptive-sharp** |
+| 10 | 1.0 | NaN | 194.014 | 200.564 | 177.420 | 178.338 | **sharp** |
+| 10 | 1.5 | NaN | 345.884 | 349.112 | 307.065 | 311.340 | **sharp** |
+| 10 | 2.0 | NaN | 489.828 | 492.861 | 433.411 | 440.250 | **sharp** |
+| 10 | 2.5 | NaN | 645.570 | 649.698 | 568.448 | 576.704 | **sharp** |
+| 10 | 3.0 | NaN | 791.824 | 797.085 | 698.773 | 710.296 | **sharp** |
+| 15 | 0.5 | NaN | 41.043 | 43.403 | 41.487 | 38.708 | **adaptive-sharp** |
+| 15 | 1.0 | NaN | 125.162 | 126.165 | 110.054 | 108.940 | **adaptive-sharp** |
+| 15 | 1.5 | NaN | 236.640 | 234.803 | 200.706 | 202.667 | **sharp** |
+| 15 | 2.0 | NaN | 347.436 | 343.013 | 289.788 | 294.613 | **sharp** |
+| 15 | 2.5 | NaN | 463.763 | 459.817 | 386.215 | 392.029 | **sharp** |
+| 15 | 3.0 | NaN | 576.095 | 568.627 | 482.090 | 490.787 | **sharp** |
+| 20 | 0.5 | NaN | 32.799 | 33.329 | 35.396 | 34.060 | **pibt** |
+| 20 | 1.0 | NaN | 93.550 | 91.802 | 80.670 | 77.286 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | 186.379 | 177.914 | 148.983 | 150.018 | **sharp** |
+| 20 | 2.0 | NaN | 276.029 | 266.606 | 221.202 | 225.253 | **sharp** |
+| 20 | 2.5 | NaN | 376.923 | 362.103 | 298.917 | 304.112 | **sharp** |
+| 20 | 3.0 | NaN | 473.703 | 451.771 | 376.551 | 383.295 | **sharp** |
+| 25 | 0.5 | NaN | 30.286 | 30.087 | 33.878 | 32.678 | **pibttp-ta** |
+| 25 | 1.0 | NaN | 75.958 | 72.623 | 65.774 | 60.833 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | 156.785 | 144.882 | 122.919 | 120.515 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | 238.724 | 219.385 | 183.525 | 184.726 | **sharp** |
+| 25 | 2.5 | NaN | 329.884 | 303.269 | 250.851 | 253.429 | **sharp** |
+| 25 | 3.0 | NaN | 410.406 | 381.370 | 317.517 | 320.944 | **sharp** |
+| 30 | 0.5 | NaN | 29.500 | 28.564 | 33.009 | 31.787 | **pibttp-ta** |
+| 30 | 1.0 | NaN | 65.370 | 60.479 | 56.881 | 51.259 | **adaptive-sharp** |
+| 30 | 1.5 | NaN | 136.732 | 121.855 | 105.428 | 103.260 | **adaptive-sharp** |
+| 30 | 2.0 | NaN | 210.214 | 187.474 | 160.075 | 159.195 | **adaptive-sharp** |
+| 30 | 2.5 | NaN | 291.760 | 262.244 | 218.469 | 219.478 | **sharp** |
+| 30 | 3.0 | NaN | 372.586 | 335.788 | 281.243 | 281.865 | **sharp** |
+
+**narrow-bicon-de**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 205.333 | 186.017 | 192.876 | 185.376 | 184.020 | **adaptive-sharp** |
+| 5 | 1.0 | 472.808 | 445.615 | 455.289 | 428.080 | 430.620 | **sharp** |
+| 5 | 1.5 | 840.181 | 692.687 | 723.310 | 675.823 | 680.759 | **sharp** |
+| 5 | 2.0 | 1028.311 | 983.024 | 994.892 | 928.994 | 933.860 | **sharp** |
+| 5 | 2.5 | NaN | NaN | 1268.588 | 1181.881 | 1190.924 | **sharp** |
+| 5 | 3.0 | NaN | NaN | 1541.362 | 1438.967 | 1450.369 | **sharp** |
+| 10 | 0.5 | NaN | 70.248 | 78.393 | 71.875 | 68.387 | **adaptive-sharp** |
+| 10 | 1.0 | NaN | 202.881 | 215.525 | 190.377 | 190.692 | **sharp** |
+| 10 | 1.5 | NaN | 374.895 | 365.524 | 321.020 | 322.118 | **sharp** |
+| 10 | 2.0 | NaN | 472.061 | 515.964 | 454.172 | 459.735 | **sharp** |
+| 10 | 2.5 | NaN | 619.931 | 672.184 | 590.555 | 597.595 | **sharp** |
+| 10 | 3.0 | NaN | NaN | 832.263 | 730.017 | 740.386 | **sharp** |
+| 15 | 0.5 | NaN | 43.650 | 47.034 | 44.078 | 41.450 | **adaptive-sharp** |
+| 15 | 1.0 | NaN | 148.375 | 136.503 | 116.546 | 115.508 | **adaptive-sharp** |
+| 15 | 1.5 | NaN | NaN | 245.516 | 206.020 | 206.590 | **sharp** |
+| 15 | 2.0 | NaN | NaN | 356.575 | 300.250 | 303.453 | **sharp** |
+| 15 | 2.5 | NaN | NaN | 473.786 | 397.939 | 403.610 | **sharp** |
+| 15 | 3.0 | NaN | NaN | 591.239 | 499.295 | 504.038 | **sharp** |
+| 20 | 0.5 | NaN | 32.616 | 36.120 | 36.797 | 35.211 | **pibt** |
+| 20 | 1.0 | NaN | NaN | 97.774 | 84.713 | 81.741 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | NaN | 186.537 | 153.536 | 151.482 | **adaptive-sharp** |
+| 20 | 2.0 | NaN | NaN | 276.123 | 228.042 | 228.697 | **sharp** |
+| 20 | 2.5 | NaN | NaN | 372.205 | 305.328 | 308.381 | **sharp** |
+| 20 | 3.0 | NaN | NaN | 469.226 | 386.845 | 389.064 | **sharp** |
+| 25 | 0.5 | NaN | 30.682 | 31.781 | 34.783 | 33.473 | **pibt** |
+| 25 | 1.0 | NaN | NaN | 77.751 | 68.184 | 64.039 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | NaN | 148.303 | 123.824 | 121.575 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | NaN | 228.289 | 187.747 | 185.409 | **adaptive-sharp** |
+| 25 | 2.5 | NaN | NaN | 310.370 | 253.187 | 253.007 | **adaptive-sharp** |
+| 25 | 3.0 | NaN | NaN | 392.794 | 322.733 | 323.860 | **sharp** |
+| 30 | 0.5 | NaN | 26.392 | 29.971 | 33.880 | 32.522 | **pibt** |
+| 30 | 1.0 | NaN | NaN | 65.104 | 58.573 | 52.652 | **adaptive-sharp** |
+| 30 | 1.5 | NaN | NaN | 123.065 | 106.819 | 102.558 | **adaptive-sharp** |
+| 30 | 2.0 | NaN | NaN | 193.803 | 161.794 | 159.725 | **adaptive-sharp** |
+| 30 | 2.5 | NaN | NaN | 267.267 | 220.124 | 218.037 | **adaptive-sharp** |
+| 30 | 3.0 | NaN | NaN | 341.595 | 282.282 | 280.200 | **adaptive-sharp** |
+
+**tree**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | NaN | 401.662 | 408.265 | 454.723 | 412.032 | **pibt** |
+| 5 | 1.0 | NaN | 847.962 | 857.966 | 904.026 | 852.701 | **pibt** |
+| 5 | 1.5 | NaN | 1317.659 | 1330.272 | 1371.831 | 1311.538 | **adaptive-sharp** |
+| 5 | 2.0 | NaN | 1770.976 | 1795.803 | 1829.259 | 1760.421 | **adaptive-sharp** |
+| 5 | 2.5 | NaN | 2232.322 | 2238.117 | 2285.013 | 2199.700 | **adaptive-sharp** |
+| 5 | 3.0 | NaN | 2685.293 | 2732.777 | 2750.094 | 2650.755 | **adaptive-sharp** |
+| 10 | 0.5 | NaN | 196.753 | 206.348 | 255.807 | 204.534 | **pibt** |
+| 10 | 1.0 | NaN | 435.753 | 435.525 | 516.226 | 440.358 | **pibttp-ta** |
+| 10 | 1.5 | NaN | 732.143 | NaN | 795.803 | 694.340 | **adaptive-sharp** |
+| 10 | 2.0 | NaN | 972.348 | NaN | 1069.240 | 949.294 | **adaptive-sharp** |
+| 10 | 2.5 | NaN | 1303.566 | NaN | 1336.520 | 1197.191 | **adaptive-sharp** |
+| 10 | 3.0 | NaN | 1437.372 | NaN | 1613.639 | 1451.872 | **pibt** |
+| 15 | 0.5 | NaN | 136.456 | 132.923 | 192.565 | 139.264 | **pibttp-ta** |
+| 15 | 1.0 | NaN | 310.176 | NaN | 390.925 | 305.766 | **adaptive-sharp** |
+| 15 | 1.5 | NaN | NaN | NaN | 597.072 | 496.909 | **adaptive-sharp** |
+| 15 | 2.0 | NaN | NaN | NaN | 810.027 | 678.368 | **adaptive-sharp** |
+| 15 | 2.5 | NaN | NaN | NaN | 1013.534 | 863.213 | **adaptive-sharp** |
+| 15 | 3.0 | NaN | NaN | NaN | 1226.630 | 1049.425 | **adaptive-sharp** |
+| 20 | 0.5 | NaN | 97.097 | NaN | 160.029 | 113.264 | **pibt** |
+| 20 | 1.0 | NaN | NaN | NaN | 325.575 | 248.154 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | NaN | NaN | 507.536 | 402.870 | **adaptive-sharp** |
+| 20 | 2.0 | NaN | NaN | NaN | 679.355 | 557.098 | **adaptive-sharp** |
+| 20 | 2.5 | NaN | NaN | NaN | 858.580 | 712.296 | **adaptive-sharp** |
+| 20 | 3.0 | NaN | NaN | NaN | 1037.643 | 869.119 | **adaptive-sharp** |
+| 25 | 0.5 | NaN | 89.985 | NaN | 140.615 | 108.197 | **pibt** |
+| 25 | 1.0 | NaN | NaN | NaN | 286.165 | 226.989 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | NaN | NaN | 442.785 | 370.292 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | NaN | NaN | 605.143 | 509.868 | **adaptive-sharp** |
+| 25 | 2.5 | NaN | NaN | NaN | 762.930 | 652.407 | **adaptive-sharp** |
+| 25 | 3.0 | NaN | NaN | NaN | 919.838 | 800.645 | **adaptive-sharp** |
+| 30 | 0.5 | NaN | 97.987 | NaN | 128.607 | 128.607 | **pibt** |
+| 30 | 1.0 | NaN | NaN | NaN | 259.873 | 259.873 | **sharp** |
+| 30 | 1.5 | NaN | NaN | NaN | 405.018 | 405.018 | **sharp** |
+| 30 | 2.0 | NaN | NaN | NaN | 552.000 | 552.000 | **sharp** |
+| 30 | 2.5 | NaN | NaN | NaN | 694.095 | 694.095 | **sharp** |
+| 30 | 3.0 | NaN | NaN | NaN | 848.693 | 848.693 | **sharp** |
+
+**well-formed**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 179.588 | 167.641 | 169.054 | 169.834 | 167.778 | **pibt** |
+| 5 | 1.0 | 426.934 | 404.061 | 407.689 | 402.826 | 402.049 | **adaptive-sharp** |
+| 5 | 1.5 | 681.647 | 650.013 | 653.302 | 641.017 | 641.082 | **sharp** |
+| 5 | 2.0 | 935.444 | 892.262 | 898.835 | 881.232 | 880.582 | **adaptive-sharp** |
+| 5 | 2.5 | 1199.042 | 1145.032 | 1149.738 | 1126.414 | 1126.782 | **sharp** |
+| 5 | 3.0 | 1452.974 | 1386.340 | 1395.599 | 1366.796 | 1367.907 | **sharp** |
+| 10 | 0.5 | 62.407 | 53.502 | 55.147 | 54.752 | 53.250 | **adaptive-sharp** |
+| 10 | 1.0 | 178.190 | 163.103 | 166.880 | 159.484 | 157.649 | **adaptive-sharp** |
+| 10 | 1.5 | 306.621 | 287.843 | 293.795 | 279.487 | 277.857 | **adaptive-sharp** |
+| 10 | 2.0 | 436.508 | 413.744 | 421.263 | 399.979 | 398.834 | **adaptive-sharp** |
+| 10 | 2.5 | 572.206 | 546.793 | 556.050 | 526.052 | 525.500 | **adaptive-sharp** |
+| 10 | 3.0 | 702.690 | 675.158 | 684.795 | 650.461 | 648.589 | **adaptive-sharp** |
+| 15 | 0.5 | 40.425 | 30.080 | 31.587 | 33.412 | 33.153 | **pibt** |
+| 15 | 1.0 | 99.427 | 86.195 | 90.793 | 83.757 | 81.799 | **adaptive-sharp** |
+| 15 | 1.5 | 184.302 | 170.222 | 176.995 | 160.772 | 158.889 | **adaptive-sharp** |
+| 15 | 2.0 | 272.021 | 257.267 | 266.360 | 241.338 | 239.942 | **adaptive-sharp** |
+| 15 | 2.5 | 363.450 | 350.776 | 362.799 | 327.226 | 325.943 | **adaptive-sharp** |
+| 15 | 3.0 | 452.966 | 438.689 | 455.242 | 411.202 | 410.107 | **adaptive-sharp** |
+| 20 | 0.5 | 39.325 | 25.208 | 25.955 | 29.159 | 28.846 | **pibt** |
+| 20 | 1.0 | 65.781 | 53.308 | 57.846 | 50.845 | 48.897 | **adaptive-sharp** |
+| 20 | 1.5 | 125.290 | 114.106 | 121.406 | 104.000 | 101.512 | **adaptive-sharp** |
+| 20 | 2.0 | 191.676 | 181.175 | 192.302 | 164.183 | 161.772 | **adaptive-sharp** |
+| 20 | 2.5 | 260.754 | 254.674 | 268.381 | 227.952 | 226.211 | **adaptive-sharp** |
+| 20 | 3.0 | 330.063 | 324.490 | 343.341 | 292.332 | 290.749 | **adaptive-sharp** |
+| 25 | 0.5 | 39.569 | 23.702 | 24.169 | 27.124 | 26.752 | **pibt** |
+| 25 | 1.0 | 49.797 | 37.867 | 41.494 | 36.509 | 34.815 | **adaptive-sharp** |
+| 25 | 1.5 | 92.472 | 82.359 | 91.305 | 72.418 | 69.466 | **adaptive-sharp** |
+| 25 | 2.0 | 144.730 | 137.081 | 148.953 | 118.371 | 116.029 | **adaptive-sharp** |
+| 25 | 2.5 | 200.032 | 199.937 | 215.589 | 169.224 | 168.048 | **adaptive-sharp** |
+| 25 | 3.0 | 256.665 | 258.221 | 280.664 | 221.661 | 219.802 | **adaptive-sharp** |
+| 30 | 0.5 | 39.571 | 22.876 | 23.346 | 26.238 | 25.758 | **pibt** |
+| 30 | 1.0 | 44.835 | 30.747 | 33.877 | 32.084 | 31.691 | **pibt** |
+| 30 | 1.5 | 72.179 | 63.870 | 72.463 | 52.914 | 50.359 | **adaptive-sharp** |
+| 30 | 2.0 | 114.890 | 109.763 | 124.654 | 89.362 | 87.295 | **adaptive-sharp** |
+| 30 | 2.5 | 160.799 | 164.558 | 184.938 | 131.135 | 129.670 | **adaptive-sharp** |
+| 30 | 3.0 | 208.293 | 216.827 | 241.786 | 174.811 | 173.784 | **adaptive-sharp** |
+
+### Response Time
+
+**narrow-bicon**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 173.378 | 157.583 | 160.551 | 154.154 | 153.969 | **adaptive-sharp** |
+| 5 | 1.0 | 414.915 | 399.854 | 406.490 | 383.056 | 385.168 | **sharp** |
+| 5 | 1.5 | 679.024 | 661.317 | 670.183 | 625.889 | 632.612 | **sharp** |
+| 5 | 2.0 | NaN | 914.292 | 923.500 | 862.656 | 871.916 | **sharp** |
+| 5 | 2.5 | NaN | 1173.069 | 1191.240 | 1109.155 | 1119.050 | **sharp** |
+| 5 | 3.0 | NaN | 1431.986 | 1443.988 | 1345.803 | 1361.766 | **sharp** |
+| 10 | 0.5 | NaN | 48.642 | 50.685 | 49.722 | 47.304 | **adaptive-sharp** |
+| 10 | 1.0 | NaN | 174.248 | 180.633 | 161.131 | 162.097 | **sharp** |
+| 10 | 1.5 | NaN | 325.789 | 329.023 | 290.719 | 295.016 | **sharp** |
+| 10 | 2.0 | NaN | 469.828 | 472.815 | 417.091 | 423.927 | **sharp** |
+| 10 | 2.5 | NaN | 625.491 | 629.547 | 552.104 | 560.373 | **sharp** |
+| 10 | 3.0 | NaN | 771.789 | 776.956 | 682.457 | 693.994 | **sharp** |
+| 15 | 0.5 | NaN | 20.150 | 22.763 | 24.534 | 22.026 | **pibt** |
+| 15 | 1.0 | NaN | 102.868 | 104.148 | 92.998 | 92.012 | **adaptive-sharp** |
+| 15 | 1.5 | NaN | 213.969 | 212.323 | 183.587 | 185.639 | **sharp** |
+| 15 | 2.0 | NaN | 324.595 | 320.484 | 272.703 | 277.621 | **sharp** |
+| 15 | 2.5 | NaN | 440.888 | 437.189 | 369.129 | 375.022 | **sharp** |
+| 15 | 3.0 | NaN | 553.185 | 546.043 | 465.039 | 473.780 | **sharp** |
+| 20 | 0.5 | NaN | 10.989 | 12.148 | 18.121 | 17.327 | **pibt** |
+| 20 | 1.0 | NaN | 68.817 | 67.795 | 63.031 | 59.875 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | 160.775 | 153.176 | 131.242 | 132.427 | **sharp** |
+| 20 | 2.0 | NaN | 250.381 | 241.736 | 203.472 | 207.651 | **sharp** |
+| 20 | 2.5 | NaN | 351.109 | 337.144 | 281.182 | 286.503 | **sharp** |
+| 20 | 3.0 | NaN | 447.826 | 426.826 | 358.793 | 365.706 | **sharp** |
+| 25 | 0.5 | NaN | 7.564 | 8.231 | 16.518 | 15.938 | **pibt** |
+| 25 | 1.0 | NaN | 48.829 | 46.898 | 47.691 | 43.093 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | 128.276 | 118.005 | 104.591 | 102.477 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | 210.009 | 192.331 | 165.215 | 166.674 | **sharp** |
+| 25 | 2.5 | NaN | 300.831 | 276.003 | 232.541 | 235.310 | **sharp** |
+| 25 | 3.0 | NaN | 381.588 | 354.159 | 299.212 | 302.850 | **sharp** |
+| 30 | 0.5 | NaN | 5.887 | 6.255 | 15.582 | 14.985 | **pibt** |
+| 30 | 1.0 | NaN | 35.871 | 33.252 | 38.396 | 33.311 | **pibttp-ta** |
+| 30 | 1.5 | NaN | 105.483 | 92.956 | 86.681 | 84.935 | **adaptive-sharp** |
+| 30 | 2.0 | NaN | 178.627 | 158.360 | 141.314 | 140.784 | **adaptive-sharp** |
+| 30 | 2.5 | NaN | 260.009 | 232.852 | 199.669 | 200.973 | **sharp** |
+| 30 | 3.0 | NaN | 340.619 | 306.231 | 262.478 | 263.349 | **sharp** |
+
+**narrow-bicon-de**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 186.865 | 167.886 | 174.458 | 168.963 | 167.611 | **adaptive-sharp** |
+| 5 | 1.0 | 454.261 | 427.410 | 436.825 | 411.722 | 414.248 | **sharp** |
+| 5 | 1.5 | 821.673 | 674.819 | 704.962 | 659.507 | 664.444 | **sharp** |
+| 5 | 2.0 | 1010.042 | 964.965 | 976.547 | 912.690 | 917.537 | **sharp** |
+| 5 | 2.5 | NaN | NaN | 1250.280 | 1165.593 | 1174.627 | **sharp** |
+| 5 | 3.0 | NaN | NaN | 1523.054 | 1422.656 | 1434.054 | **sharp** |
+| 10 | 0.5 | NaN | 50.531 | 58.093 | 54.745 | 51.452 | **pibt** |
+| 10 | 1.0 | NaN | 182.381 | 194.714 | 173.329 | 173.683 | **sharp** |
+| 10 | 1.5 | NaN | 354.158 | 344.655 | 304.016 | 305.167 | **sharp** |
+| 10 | 2.0 | NaN | 452.789 | 495.174 | 437.159 | 442.805 | **sharp** |
+| 10 | 2.5 | NaN | 599.921 | 651.411 | 573.584 | 580.668 | **sharp** |
+| 10 | 3.0 | NaN | NaN | 811.382 | 713.016 | 723.425 | **sharp** |
+| 15 | 0.5 | NaN | 22.319 | 25.450 | 26.476 | 24.136 | **pibt** |
+| 15 | 1.0 | NaN | 124.867 | 113.604 | 98.838 | 98.012 | **adaptive-sharp** |
+| 15 | 1.5 | NaN | NaN | 222.364 | 188.372 | 189.107 | **sharp** |
+| 15 | 2.0 | NaN | NaN | 333.467 | 282.609 | 285.930 | **sharp** |
+| 15 | 2.5 | NaN | NaN | 450.569 | 380.303 | 386.100 | **sharp** |
+| 15 | 3.0 | NaN | NaN | 567.982 | 481.643 | 486.507 | **sharp** |
+| 20 | 0.5 | NaN | 10.268 | 13.689 | 18.883 | 17.806 | **pibt** |
+| 20 | 1.0 | NaN | NaN | 73.096 | 66.411 | 63.760 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | NaN | 161.155 | 135.299 | 133.518 | **adaptive-sharp** |
+| 20 | 2.0 | NaN | NaN | 250.689 | 209.781 | 210.648 | **sharp** |
+| 20 | 2.5 | NaN | NaN | 346.712 | 287.074 | 290.349 | **sharp** |
+| 20 | 3.0 | NaN | NaN | 443.645 | 368.579 | 370.990 | **sharp** |
+| 25 | 0.5 | NaN | 8.119 | 8.951 | 16.739 | 16.020 | **pibt** |
+| 25 | 1.0 | NaN | NaN | 51.115 | 49.467 | 45.739 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | NaN | 120.927 | 105.103 | 103.189 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | NaN | 200.684 | 168.965 | 166.920 | **adaptive-sharp** |
+| 25 | 2.5 | NaN | NaN | 282.729 | 234.441 | 234.544 | **sharp** |
+| 25 | 3.0 | NaN | NaN | 365.018 | 303.956 | 305.337 | **sharp** |
+| 30 | 0.5 | NaN | 5.200 | 6.780 | 15.817 | 15.060 | **pibt** |
+| 30 | 1.0 | NaN | NaN | 36.967 | 39.510 | 34.132 | **adaptive-sharp** |
+| 30 | 1.5 | NaN | NaN | 93.963 | 87.666 | 83.822 | **adaptive-sharp** |
+| 30 | 2.0 | NaN | NaN | 164.149 | 142.569 | 140.885 | **adaptive-sharp** |
+| 30 | 2.5 | NaN | NaN | 237.496 | 200.923 | 199.191 | **adaptive-sharp** |
+| 30 | 3.0 | NaN | NaN | 311.690 | 263.032 | 261.277 | **adaptive-sharp** |
+
+**tree**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | NaN | 370.754 | 377.340 | 427.047 | 384.511 | **pibt** |
+| 5 | 1.0 | NaN | 817.186 | 826.939 | 876.499 | 825.308 | **pibt** |
+| 5 | 1.5 | NaN | 1286.764 | 1299.078 | 1344.251 | 1283.998 | **adaptive-sharp** |
+| 5 | 2.0 | NaN | 1740.120 | 1764.847 | 1801.672 | 1732.897 | **adaptive-sharp** |
+| 5 | 2.5 | NaN | 2201.552 | 2207.143 | 2257.485 | 2172.225 | **adaptive-sharp** |
+| 5 | 3.0 | NaN | 2654.616 | 2701.648 | 2722.576 | 2623.274 | **adaptive-sharp** |
+| 10 | 0.5 | NaN | 161.866 | 171.434 | 227.058 | 176.036 | **pibt** |
+| 10 | 1.0 | NaN | 400.830 | 400.135 | 487.611 | 411.920 | **pibttp-ta** |
+| 10 | 1.5 | NaN | 696.302 | NaN | 767.052 | 665.754 | **adaptive-sharp** |
+| 10 | 2.0 | NaN | 937.203 | NaN | 1040.554 | 920.666 | **adaptive-sharp** |
+| 10 | 2.5 | NaN | 1267.433 | NaN | 1307.890 | 1168.606 | **adaptive-sharp** |
+| 10 | 3.0 | NaN | 1402.755 | NaN | 1585.011 | 1423.261 | **pibt** |
+| 15 | 0.5 | NaN | 98.120 | 94.375 | 163.007 | 109.964 | **pibttp-ta** |
+| 15 | 1.0 | NaN | 270.487 | NaN | 361.488 | 276.303 | **pibt** |
+| 15 | 1.5 | NaN | NaN | NaN | 567.505 | 467.232 | **adaptive-sharp** |
+| 15 | 2.0 | NaN | NaN | NaN | 780.431 | 648.656 | **adaptive-sharp** |
+| 15 | 2.5 | NaN | NaN | NaN | 984.007 | 833.552 | **adaptive-sharp** |
+| 15 | 3.0 | NaN | NaN | NaN | 1197.109 | 1019.712 | **adaptive-sharp** |
+| 20 | 0.5 | NaN | 57.948 | NaN | 129.955 | 83.182 | **pibt** |
+| 20 | 1.0 | NaN | NaN | NaN | 295.503 | 217.684 | **adaptive-sharp** |
+| 20 | 1.5 | NaN | NaN | NaN | 477.269 | 372.159 | **adaptive-sharp** |
+| 20 | 2.0 | NaN | NaN | NaN | 649.086 | 526.314 | **adaptive-sharp** |
+| 20 | 2.5 | NaN | NaN | NaN | 828.362 | 681.534 | **adaptive-sharp** |
+| 20 | 3.0 | NaN | NaN | NaN | 1007.389 | 838.334 | **adaptive-sharp** |
+| 25 | 0.5 | NaN | 47.067 | NaN | 110.079 | 77.358 | **pibt** |
+| 25 | 1.0 | NaN | NaN | NaN | 255.493 | 195.596 | **adaptive-sharp** |
+| 25 | 1.5 | NaN | NaN | NaN | 411.972 | 338.703 | **adaptive-sharp** |
+| 25 | 2.0 | NaN | NaN | NaN | 574.299 | 478.223 | **adaptive-sharp** |
+| 25 | 2.5 | NaN | NaN | NaN | 732.096 | 620.791 | **adaptive-sharp** |
+| 25 | 3.0 | NaN | NaN | NaN | 889.031 | 769.014 | **adaptive-sharp** |
+| 30 | 0.5 | NaN | 47.059 | NaN | 97.664 | 97.664 | **pibt** |
+| 30 | 1.0 | NaN | NaN | NaN | 228.730 | 228.730 | **sharp** |
+| 30 | 1.5 | NaN | NaN | NaN | 373.705 | 373.705 | **sharp** |
+| 30 | 2.0 | NaN | NaN | NaN | 520.658 | 520.658 | **sharp** |
+| 30 | 2.5 | NaN | NaN | NaN | 662.798 | 662.798 | **sharp** |
+| 30 | 3.0 | NaN | NaN | NaN | 817.380 | 817.380 | **sharp** |
+
+**well-formed**
+
+| Agents | TaskProb | tp | pibt | pibttp-ta | sharp | adaptive-sharp | Best |
+|--------|----------|----------|----------|----------|----------|----------|------|
+| 5 | 0.5 | 162.999 | 150.585 | 151.911 | 153.923 | 151.929 | **pibt** |
+| 5 | 1.0 | 410.208 | 387.138 | 390.688 | 386.924 | 386.191 | **adaptive-sharp** |
+| 5 | 1.5 | 664.798 | 633.151 | 636.354 | 625.084 | 625.195 | **sharp** |
+| 5 | 2.0 | 918.601 | 875.485 | 881.966 | 865.338 | 864.719 | **adaptive-sharp** |
+| 5 | 2.5 | 1182.145 | 1128.277 | 1132.906 | 1110.503 | 1110.909 | **sharp** |
+| 5 | 3.0 | 1436.071 | 1369.612 | 1378.781 | 1350.888 | 1352.035 | **sharp** |
+| 10 | 0.5 | 44.870 | 35.720 | 37.249 | 38.483 | 37.138 | **pibt** |
+| 10 | 1.0 | 160.597 | 145.254 | 148.845 | 143.185 | 141.488 | **adaptive-sharp** |
+| 10 | 1.5 | 288.950 | 270.033 | 275.766 | 263.159 | 261.649 | **adaptive-sharp** |
+| 10 | 2.0 | 418.887 | 396.051 | 403.369 | 383.691 | 382.657 | **adaptive-sharp** |
+| 10 | 2.5 | 554.539 | 529.113 | 538.137 | 509.745 | 509.296 | **adaptive-sharp** |
+| 10 | 3.0 | 685.027 | 657.497 | 666.931 | 634.148 | 632.385 | **adaptive-sharp** |
+| 15 | 0.5 | 22.041 | 11.975 | 13.278 | 16.891 | 16.934 | **pibt** |
+| 15 | 1.0 | 80.999 | 67.504 | 71.790 | 67.065 | 65.321 | **adaptive-sharp** |
+| 15 | 1.5 | 165.840 | 151.459 | 157.862 | 144.034 | 142.342 | **adaptive-sharp** |
+| 15 | 2.0 | 253.669 | 238.605 | 247.307 | 224.631 | 223.403 | **adaptive-sharp** |
+| 15 | 2.5 | 345.074 | 332.101 | 343.709 | 310.509 | 309.390 | **adaptive-sharp** |
+| 15 | 3.0 | 434.608 | 420.072 | 436.161 | 394.484 | 393.555 | **adaptive-sharp** |
+| 20 | 0.5 | 20.461 | 6.994 | 7.497 | 12.603 | 12.638 | **pibt** |
+| 20 | 1.0 | 46.456 | 33.850 | 37.873 | 33.765 | 32.135 | **adaptive-sharp** |
+| 20 | 1.5 | 106.072 | 94.353 | 101.064 | 86.840 | 84.630 | **adaptive-sharp** |
+| 20 | 2.0 | 172.583 | 161.474 | 171.973 | 147.052 | 144.909 | **adaptive-sharp** |
+| 20 | 2.5 | 241.687 | 234.937 | 247.985 | 210.813 | 209.297 | **adaptive-sharp** |
+| 20 | 3.0 | 311.035 | 304.797 | 322.928 | 275.190 | 273.810 | **adaptive-sharp** |
+| 25 | 0.5 | 20.548 | 5.376 | 5.620 | 10.535 | 10.528 | **pibt** |
+| 25 | 1.0 | 29.697 | 17.804 | 20.794 | 19.110 | 17.906 | **pibt** |
+| 25 | 1.5 | 72.508 | 61.585 | 69.604 | 54.874 | 52.267 | **adaptive-sharp** |
+| 25 | 2.0 | 124.922 | 116.282 | 127.264 | 100.847 | 98.814 | **adaptive-sharp** |
+| 25 | 2.5 | 180.310 | 179.020 | 193.723 | 151.675 | 150.777 | **adaptive-sharp** |
+| 25 | 3.0 | 236.995 | 237.342 | 258.656 | 204.098 | 202.506 | **adaptive-sharp** |
+| 30 | 0.5 | 20.528 | 4.483 | 4.703 | 9.597 | 9.515 | **pibt** |
+| 30 | 1.0 | 23.980 | 10.248 | 12.627 | 14.512 | 14.724 | **pibt** |
+| 30 | 1.5 | 51.498 | 42.026 | 49.487 | 35.006 | 32.889 | **adaptive-sharp** |
+| 30 | 2.0 | 94.406 | 87.720 | 101.269 | 71.440 | 69.732 | **adaptive-sharp** |
+| 30 | 2.5 | 140.438 | 142.323 | 161.269 | 113.185 | 112.031 | **adaptive-sharp** |
+| 30 | 3.0 | 187.987 | 194.643 | 218.072 | 156.853 | 156.104 | **adaptive-sharp** |
+
+
+## A♯ vs SHARP: Relative Improvement (Paired by Seed)
+
+For each configuration and seed, we compute ratio = metric(A♯)/metric(SHARP) and improvement = (1 - ratio) * 100.
+We summarize improvement (%) over configurations within each map (SUCCESS-only; full-seed configs only).
+
+### Makespan
+
+- narrow-bicon: median=0.95%, mean=1.14%, min=-0.31%, max=4.61% (better 32/36, worse 4/36)
+- narrow-bicon-de: median=1.50%, mean=1.55%, min=0.16%, max=4.27% (better 36/36, worse 0/36)
+- tree: median=16.31%, mean=13.89%, min=0.00%, max=21.84% (better 30/36, worse 0/36)
+- well-formed: median=1.46%, mean=1.44%, min=0.43%, max=2.74% (better 36/36, worse 0/36)
+
+### Service Time
+
+- narrow-bicon: median=-0.78%, mean=0.49%, min=-1.91%, max=9.53% (better 12/36, worse 24/36)
+- narrow-bicon-de: median=-0.12%, mean=1.03%, min=-1.46%, max=9.54% (better 17/36, worse 19/36)
+- tree: median=14.40%, mean=12.37%, min=0.00%, max=28.84% (better 30/36, worse 0/36)
+- well-formed: median=0.92%, mean=1.29%, min=-0.09%, max=4.79% (better 33/36, worse 3/36)
+
+
+## WARNING: Overall Averages (USE WITH CAUTION)
+These averages may be misleading if algorithms succeed in different configurations.
+
+| Metric | tp | pibt | pibttp-ta | sharp | adaptive-sharp |
+|---|---|---|---|---|---|
+| Agent Utilization | NaN | NaN | NaN | NaN | NaN |
+| Computation Time Seconds | 1.746 | 1.366 | 1.525 | 32.124 | 21.761 |
+| Distance Per Agent | NaN | NaN | NaN | NaN | NaN |
+| Edge Collisions | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Makespan | 1031.394 | 1202.725 | 1176.496 | 1328.981 | 1239.645 |
+| Planner | NaN | NaN | NaN | NaN | NaN |
+| Response Time | 326.795 | 391.666 | 378.767 | 410.885 | 391.358 |
+| Service Time | 345.345 | 415.237 | 401.614 | 431.256 | 411.611 |
+| Stall Detected | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Tasks Completed | 498.008 | 483.732 | 518.834 | 527.165 | 527.165 |
+| Tasks Generated | 498.008 | 483.732 | 518.834 | 527.165 | 527.165 |
+| Teleportations | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Timesteps | 1030.394 | 1201.725 | 1175.496 | 1327.981 | 1238.645 |
+| Total Distance | 10185.245 | 12701.295 | 13497.121 | 14558.094 | 13548.818 |
+| Vertex Collisions | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Run Wall Time Seconds | 2.034 | 1.611 | 1.910 | 32.388 | 22.023 |
+
+Detailed per-configuration statistics are available in `algo_comparison_statistics.csv`.
+Plots for each metric are stored in the `plots/` directory inside the experiment folder.
