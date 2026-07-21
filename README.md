@@ -10,6 +10,10 @@ Research artifact for the paper:
 
 A♯ extends the fixed-Haven SHARP baseline by selecting an available retreat Haven at task-assignment time. The artifact contains the simulator, planner implementations, machine-readable maps, paired-task generator, experiment runner, analysis scripts, and generated plots used in the paper.
 
+<p align="center">
+  <img src="ST-MAPD-anime.gif" alt="Animation of a multi-agent pickup-and-delivery run in the warehouse environment" width="960">
+</p>
+
 ## Terms of Use
 
 This source code is provided for evaluation and research purposes only.
