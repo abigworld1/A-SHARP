@@ -1460,7 +1460,8 @@ class SharpSimulator:
         remaining_task_ids = set(task_lookup.keys())
 
         while remaining_task_ids:
-            current_candidates = [task_lookup[task_id] for task_id in remaining_task_ids]
+            # Keep nearest-task ties deterministic and aligned with task ID order.
+            current_candidates = [task_lookup[task_id] for task_id in sorted(remaining_task_ids)]
             best = self._pick_best_candidate_sharp(current_candidates)
 
             if best is None:
@@ -1490,7 +1491,8 @@ class SharpSimulator:
         remaining_task_ids = set(task_lookup.keys())
 
         while remaining_task_ids:
-            current_candidates = [task_lookup[task_id] for task_id in remaining_task_ids]
+            # Keep nearest-task ties deterministic and aligned with task ID order.
+            current_candidates = [task_lookup[task_id] for task_id in sorted(remaining_task_ids)]
             best = self._pick_best_candidate_adaptive_sharp(current_candidates)
 
             if best is None:

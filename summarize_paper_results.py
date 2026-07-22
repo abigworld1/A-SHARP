@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
 """Reproduce the SHARP/A-sharp effect-summary table in the paper.
 
-The script operates on the released per-run CSV.  For each map, agent count,
-task rate, and metric, it:
+The script operates on the per-run CSV used by the authors.  For the
+prespecified primary SHARP versus adaptive-sharp comparison, it pairs runs by
+random seed, applies a two-sided Wilcoxon signed-rank test in each
+configuration, and applies Holm correction across all 138 configurations
+separately for makespan and service time.
 
-1. retains algorithms with 100% success;
-2. pairs their runs by run_index;
-3. applies a Friedman test followed, when significant, by all pairwise
-   Wilcoxon signed-rank tests with Holm correction (or a direct Wilcoxon test
-   when exactly two algorithms qualify); and
-4. records the direction and significance of SHARP versus adaptive-sharp.
-
-Configurations with no alternative Haven are excluded from the paper summary.
+Configurations without a Haven surplus (|A| < |H|) are excluded from the
+paper summary.
 The configuration-level relative change is computed from the two 100-seed
 means as 100 * (SHARP - adaptive-SHARP) / SHARP.
 """
@@ -19,7 +16,6 @@ means as 100 * (SHARP - adaptive-SHARP) / SHARP.
 from __future__ import annotations
 
 import argparse
-import itertools
 from pathlib import Path
 from typing import Dict, List, Sequence, Tuple
 
@@ -28,7 +24,7 @@ import pandas as pd
 from scipy import stats
 
 
-ALGORITHM_ORDER = ["tp", "pibt", "pibttp-ta", "sharp", "adaptive-sharp"]
+PRIMARY_ALGORITHMS = ["sharp", "adaptive-sharp"]
 METRICS = {
     "makespan": "metrics_makespan",
     "service time": "metrics_service_time",
@@ -88,25 +84,31 @@ def holm_adjust(p_values: Sequence[float]) -> Tuple[np.ndarray, np.ndarray]:
 def signed_rank(a: np.ndarray, b: np.ndarray) -> float:
     if np.allclose(a - b, 0.0):
         return 1.0
-    return float(stats.wilcoxon(a, b, alternative="two-sided").pvalue)
-
-
-def successful_algorithms(config: pd.DataFrame) -> List[str]:
-    result: List[str] = []
-    for algorithm in ALGORITHM_ORDER:
-        runs = config[config["algorithm"] == algorithm]
-        if len(runs) == 100 and bool(runs["metrics_success"].all()):
-            result.append(algorithm)
-    return result
+    return float(
+        stats.wilcoxon(
+            a,
+            b,
+            alternative="two-sided",
+            zero_method="wilcox",
+            correction=False,
+            method="auto",
+        ).pvalue
+    )
 
 
 def compare_configuration(
-    config: pd.DataFrame, metric: str, algorithms: Sequence[str]
-) -> Tuple[bool, str, float, int]:
-    wide = config[config["algorithm"].isin(algorithms)].pivot(
-        index="run_index", columns="algorithm", values=metric
+    config: pd.DataFrame, metric: str
+) -> Tuple[str, float, float, int]:
+    primary = config[config["algorithm"].isin(PRIMARY_ALGORITHMS)]
+    for algorithm in PRIMARY_ALGORITHMS:
+        runs = primary[primary["algorithm"] == algorithm]
+        if len(runs) != 100 or not bool(runs["metrics_success"].all()):
+            raise ValueError(f"{algorithm} lacks 100 successful paired runs")
+
+    wide = primary.pivot(
+        index="random_seed", columns="algorithm", values=metric
     )
-    wide = wide.reindex(columns=list(algorithms)).dropna()
+    wide = wide.reindex(columns=PRIMARY_ALGORITHMS).dropna()
     if len(wide) != 100:
         raise ValueError(f"Expected 100 complete paired runs, found {len(wide)}")
 
@@ -114,26 +116,7 @@ def compare_configuration(
     adaptive = wide["adaptive-sharp"].to_numpy(dtype=float)
     delta = 100.0 * (float(np.mean(sharp)) - float(np.mean(adaptive))) / float(np.mean(sharp))
     better = "adaptive-sharp" if np.mean(adaptive) < np.mean(sharp) else "sharp"
-
-    if len(algorithms) == 2:
-        p_adjusted = signed_rank(sharp, adaptive)
-        return p_adjusted <= 0.05, better, p_adjusted, len(wide)
-
-    arrays = [wide[name].to_numpy(dtype=float) for name in algorithms]
-    omnibus_p = float(stats.friedmanchisquare(*arrays).pvalue)
-    if omnibus_p > 0.05:
-        return False, better, 1.0, len(wide)
-
-    pairs = list(itertools.combinations(algorithms, 2))
-    raw_p = [
-        signed_rank(
-            wide[left].to_numpy(dtype=float), wide[right].to_numpy(dtype=float)
-        )
-        for left, right in pairs
-    ]
-    reject, adjusted = holm_adjust(raw_p)
-    target = pairs.index(("sharp", "adaptive-sharp"))
-    return bool(reject[target]), better, float(adjusted[target]), len(wide)
+    return better, delta, signed_rank(sharp, adaptive), len(wide)
 
 
 def load_results(path: Path) -> pd.DataFrame:
@@ -142,7 +125,7 @@ def load_results(path: Path) -> pd.DataFrame:
         "num_agents",
         "task_spawn_prob",
         "algorithm",
-        "run_index",
+        "random_seed",
         "metrics_success",
         *METRICS.values(),
     ]
@@ -169,23 +152,10 @@ def main() -> int:
             raise ValueError(f"No Haven count is available for map {map_name!r}")
         if int(num_agents) >= counts[map_name]:
             continue
-        algorithms = successful_algorithms(config)
-        if "sharp" not in algorithms or "adaptive-sharp" not in algorithms:
-            raise ValueError(
-                f"SHARP pair lacks 100% success for {map_name}, {num_agents}, {task_rate}"
-            )
         for metric_label, metric_column in METRICS.items():
-            significant, better, adjusted_p, paired_runs = compare_configuration(
-                config, metric_column, algorithms
+            better, delta, raw_p, paired_runs = compare_configuration(
+                config, metric_column
             )
-            means = config.groupby("algorithm")[metric_column].mean()
-            delta = 100.0 * (
-                float(means["sharp"]) - float(means["adaptive-sharp"])
-            ) / float(means["sharp"])
-            if significant:
-                outcome = "adaptive-sharp" if better == "adaptive-sharp" else "sharp"
-            else:
-                outcome = "not significant"
             rows.append(
                 {
                     "map_name": map_name,
@@ -194,14 +164,25 @@ def main() -> int:
                     "task_spawn_prob": float(task_rate),
                     "metric": metric_label,
                     "paired_runs": paired_runs,
-                    "algorithms_with_100pct_success": ";".join(algorithms),
+                    "algorithms_with_100pct_success": ";".join(PRIMARY_ALGORITHMS),
                     "delta_percent": delta,
-                    "holm_adjusted_p": adjusted_p,
-                    "outcome": outcome,
+                    "raw_p": raw_p,
+                    "better": better,
                 }
             )
 
     detail = pd.DataFrame(rows)
+    detail["holm_adjusted_p"] = np.nan
+    detail["outcome"] = "not significant"
+    for metric_label in METRICS:
+        mask = detail["metric"] == metric_label
+        reject, adjusted = holm_adjust(detail.loc[mask, "raw_p"].to_numpy())
+        detail.loc[mask, "holm_adjusted_p"] = adjusted
+        significant_indices = detail.index[mask][reject]
+        detail.loc[significant_indices, "outcome"] = detail.loc[
+            significant_indices, "better"
+        ]
+
     output_path.parent.mkdir(parents=True, exist_ok=True)
     detail.to_csv(output_path, index=False)
 

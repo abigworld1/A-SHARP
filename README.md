@@ -120,10 +120,10 @@ The two JSON files contain collision checks, success status, task metrics, and c
 
 ## Full Experiment Sweep
 
-The full 72,000-run sweep can take a long time on a machine comparable to the reported 32-core CPU environment:
+The full 72,000-run sweep can take a long time. The reported host exposed 24 logical processors; for example:
 
 ```bash
-bash run_experiment.sh --jobs 32
+bash run_experiment.sh --jobs 24
 ```
 
 The runner first creates deterministic JSON task schedules under `experiments/<timestamp>_algo_comparison/tasks/`, then writes per-run metrics and an aggregate CSV under the same experiment directory. For a limited execution check, use:
@@ -158,7 +158,7 @@ Reproduce the configuration-level effect-summary table reported in the paper:
 python summarize_paper_results.py
 ```
 
-The script validates the 72,000-row input, excludes configurations with no alternative Haven, applies the paper's paired Friedman/Wilcoxon procedure with within-configuration Holm correction, prints the eight table rows, and writes 276 configuration-metric rows to `results/paper_effect_summary.csv`. The released raw CSV has SHA-256 checksum `f109648c95d3f70e723fd2bbbfc3083a3a535aa1e31bd4135d8b8e44205f23c3`.
+The script validates the 72,000-row input, excludes configurations without a Haven surplus (`|A| < |H|`), pairs SHARP and adaptive-SHARP runs by random seed, applies two-sided Wilcoxon signed-rank tests, and applies Holm correction across all 138 configurations separately for makespan and service time. It prints the eight paper-table rows and writes 276 configuration-metric rows to `results/paper_effect_summary.csv`. The per-run CSV used by the authors has SHA-256 checksum `f109648c95d3f70e723fd2bbbfc3083a3a535aa1e31bd4135d8b8e44205f23c3`.
 
 Reported runtime values are implementation- and machine-dependent. Task performance and paired statistical comparisons should be reproduced using the same maps, schedules, parameters, and algorithm versions recorded above.
 
